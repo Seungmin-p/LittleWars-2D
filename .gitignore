@@ -1,0 +1,8 @@
+/.idea
+/.utmp
+*.csproj
+/Library
+*.sln
+/Logs
+/obj
+/UserSettings
